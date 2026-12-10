@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.1.0"
+  version: "3.2.1"
 
 package:
   name: pystemmer
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pystemmer/pystemmer-${{ version }}.tar.gz
-  sha256: 083cc3ed90f4c3b0668f8e31c2925cbb4db3bf0fd6d710e0ad0914f33685f7df
+  sha256: 62a3da76f225fc7aeb84d038c3764570dbf88fb5baf030fca41af76e91b15aba
 
 build:
-  number: 3
+  number: 0
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
 requirements:
